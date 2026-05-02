@@ -5,16 +5,25 @@ const About = () => {
     <div className="about-section" id="about">
       <div className="about-me">
         <h3 className="title">About Me</h3>
-       <p className="para">
-  I’m Piyush Srivastava, a Full Stack Developer with 4 years of experience based in Ghaziabad. 
-  I specialize in building scalable and high-performance web applications using modern technologies. 
-  I have hands-on experience working with React, Next.js, and Vue for frontend development, 
-  and Django for backend development along with REST API design. 
 
-  I’ve also worked extensively with PostgreSQL for database management, 
-  and have deployed applications using DigitalOcean, Docker, and GitHub. 
-  I enjoy turning complex problems into simple, efficient, and user-friendly solutions.
-</p>
+        <p className="para">
+          I’m Bhaskar Kumar, a performance-driven Digital Marketer with 2+ years
+          of hands-on experience in Google Ads, Meta Ads, and lead generation
+          campaigns.
+          <br />
+          <br />
+          I specialize in creating high-performance marketing campaigns focused
+          on generating quality leads, increasing inbound calls, and delivering
+          strong ROI. With a solid background in sales and digital marketing, I
+          understand both customer psychology and performance metrics, helping
+          me build strategies that actually convert.
+          <br />
+          <br />
+          Currently, I work with international clients, managing high-budget
+          campaigns and optimizing performance through data-driven strategies,
+          audience targeting, keyword research, and continuous campaign
+          improvement.
+        </p>
       </div>
     </div>
   );

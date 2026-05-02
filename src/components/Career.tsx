@@ -2,7 +2,7 @@ import "./styles/Career.css";
 
 const Career = () => {
   return (
-    <div className="career-section section-container">
+    <div className="career-section section-container" id="career">
       <div className="career-container">
         <h2>
           My career <span>&</span>
@@ -14,62 +14,63 @@ const Career = () => {
             <div className="career-dot"></div>
           </div>
 
-          {/* ✅ Current Role */}
+          {/* Current Role */}
           <div className="career-info-box">
             <div className="career-info-in">
               <div className="career-role">
-                <h4>Full-Stack Developer</h4>
-                <h5>Securium Solutions Pvt Ltd</h5>
+                <h4>Digital Marketer – Google Ads</h4>
+                <h5>Goranggo Solutions Pvt. Ltd.</h5>
               </div>
-              <h3>Oct 2024 – Present</h3>
+              <h3>Nov 2025 – Present</h3>
             </div>
             <p>
-              Built and maintained full-stack web applications using React.js,
-              Vue.js, Django, and PHP. Designed and implemented secure JWT-based
-              REST APIs with role-based authentication. Collaborated with
-              cybersecurity teams to identify and fix vulnerabilities following
-              OWASP practices. Managed cloud deployments using DigitalOcean,
-              Docker, and GitHub Actions CI/CD. Developed internal dashboards
-              and automation tools to improve efficiency and reduce manual work,
-              while also mentoring junior developers and conducting code reviews.
+              Managing 15+ USA-based healthcare client accounts with
+              high-budget Google Ads campaigns averaging around $2000/day
+              per client. Focused on patient acquisition through Search Ads,
+              Call Campaigns, and Lead Generation strategies. Specialized in
+              high-intent keyword targeting, call ad optimization, negative
+              keyword filtering, and geo-targeting for local healthcare clinics.
+              Continuously improving ROI, reducing CPL, and scaling campaigns
+              while maintaining strong conversion performance.
             </p>
           </div>
 
-          {/* ✅ Previous Role */}
+          {/* Previous Role */}
           <div className="career-info-box">
             <div className="career-info-in">
               <div className="career-role">
-                <h4>Front-End Developer</h4>
-                <h5>Digital Rubix</h5>
+                <h4>Performance Marketer</h4>
+                <h5>Securium Solutions Pvt. Ltd.</h5>
               </div>
-              <h3>Aug 2022 – Sep 2024</h3>
+              <h3>Start Date – Oct 2025</h3>
             </div>
             <p>
-              Delivered 200+ responsive and SEO-optimized landing pages using
-              HTML, CSS, and JavaScript. Converted Figma and PSD designs into
-              pixel-perfect, high-performance UI components. Improved website
-              performance using lazy loading and code splitting techniques.
-              Integrated third-party services like Stripe, HubSpot, and Google
-              Analytics, while collaborating closely with backend teams and
-              participating in agile development cycles.
+              Managed Google Ads and Meta Ads campaigns across multiple
+              industries with a strong focus on lead generation and ROI
+              optimization. Worked on keyword research, audience targeting,
+              campaign setup, ad copy optimization, and performance tracking.
+              Improved campaign efficiency through data-driven strategies,
+              daily monitoring, and continuous optimization to maximize
+              conversions and reduce acquisition costs.
             </p>
           </div>
 
-          {/* ✅ Current Focus */}
+          {/* Current Focus */}
           <div className="career-info-box">
             <div className="career-info-in">
               <div className="career-role">
-                <h4>Full Stack Developer</h4>
+                <h4>Performance Marketing Specialist</h4>
                 <h5>Continuous Growth</h5>
               </div>
               <h3>NOW</h3>
             </div>
             <p>
-              Currently focused on building scalable and high-performance web
-              applications, improving backend architecture, and exploring modern
-              cloud and DevOps technologies. Continuously learning and applying
-              best practices to deliver efficient and reliable software
-              solutions.
+              Currently focused on scaling high-performance Google Ads and
+              Meta Ads campaigns, improving lead quality, optimizing conversion
+              funnels, and delivering better ROAS for clients. Continuously
+              exploring advanced targeting strategies, automation, analytics,
+              and performance marketing techniques to drive measurable business
+              growth.
             </p>
           </div>
         </div>

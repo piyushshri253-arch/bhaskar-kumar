@@ -9,9 +9,9 @@ const Landing = ({ children }: PropsWithChildren) => {
         <div className="landing-intro">
           <h2 className="fade-in">Hello! I'm</h2>
           <h1 className="slide-up">
-            Piyush 
+            Bhaskar
             <br />
-            <span>Srivastava</span>
+            <span>Kumar</span>
           </h1>
         </div>
 
@@ -19,13 +19,13 @@ const Landing = ({ children }: PropsWithChildren) => {
           <h3 className="fade-in-delay">A Creative</h3>
 
           <h2 className="landing-info-h2">
-            <div className="landing-h2-1">Full Stack</div>
-            <div className="landing-h2-2">Developer</div>
+            <div className="landing-h2-1">Digital </div>
+            <div className="landing-h2-2">Marketing</div>
           </h2>
 
           <h2>
-            <div className="landing-h2-info">Developer</div>
-            <div className="landing-h2-info-1">Engineer</div>
+            <div className="landing-h2-info">PPC</div>
+            <div className="landing-h2-info-1">Googleads</div>
           </h2>
 
           {/* 🔥 Resume + Hire Me Buttons */}

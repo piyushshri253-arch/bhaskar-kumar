@@ -5,34 +5,39 @@ import { MdArrowBack, MdArrowForward } from "react-icons/md";
 
 const projects = [
   {
-    title: "securiumx.com",
-    category: "bug bounty website",
-    tools: "react vue python postsql postsql docker digital ocean",
-    image: "/images/securiumx.png",
+    title: "USA Healthcare Lead Generation",
+    category: "Google Ads Campaign",
+    tools:
+      "Search Ads, Call Ads, High-Intent Keywords, Geo Targeting, Conversion Tracking",
+    image: "/images/healthcare.png",
   },
   {
-    title: "Travel Website",
-    category: "Travel agency",
-    tools: "nextjs api, python, docker, django, postsql, ",
-    image: "/images/Travel.png",
+    title: "Patient Call Acquisition",
+    category: "Performance Marketing",
+    tools:
+      "Call-Only Campaigns, Landing Page Optimization, Negative Keywords, ROI Optimization",
+    image: "/images/patient-call.png",
   },
   {
-    title: "Bond Cancellation",
-    category: "Import-Export Automation",
-    tools: "Angular, Next.js, NestJS, Workflows",
-    image: "/images/bond.png",
+    title: "Meta Ads Lead Funnel",
+    category: "Facebook & Instagram Ads",
+    tools:
+      "Audience Targeting, Creative Testing, Lead Forms, Retargeting Campaigns",
+    image: "/images/meta-ads.png",
   },
   {
-    title: "Sapphire",
-    category: "CRM Platform",
-    tools: "AngularJS, NestJS, PostgreSQL",
-    image: "/images/sapphire.png",
+    title: "Campaign Optimization",
+    category: "Performance Scaling",
+    tools:
+      "A/B Testing, Bid Optimization, CPL Reduction, Conversion Rate Improvement",
+    image: "/images/optimization.png",
   },
   {
-    title: "Mpro",
-    category: "Insurance Platform",
-    tools: "React.js, Node.js, Microservices",
-    image: "/images/Maxlife.png",
+    title: "International Client Growth",
+    category: "High Budget Campaign Management",
+    tools:
+      "Budget Scaling, Analytics, Reporting, ROAS Optimization, Lead Quality Enhancement",
+    image: "/images/client-growth.png",
   },
 ];
 
@@ -70,7 +75,6 @@ const Work = () => {
         </h2>
 
         <div className="carousel-wrapper">
-          {/* Navigation Arrows */}
           <button
             className="carousel-arrow carousel-arrow-left"
             onClick={goToPrev}
@@ -79,6 +83,7 @@ const Work = () => {
           >
             <MdArrowBack />
           </button>
+
           <button
             className="carousel-arrow carousel-arrow-right"
             onClick={goToNext}
@@ -88,7 +93,6 @@ const Work = () => {
             <MdArrowForward />
           </button>
 
-          {/* Slides */}
           <div className="carousel-track-container">
             <div
               className="carousel-track"
@@ -103,17 +107,23 @@ const Work = () => {
                       <div className="carousel-number">
                         <h3>0{index + 1}</h3>
                       </div>
+
                       <div className="carousel-details">
                         <h4>{project.title}</h4>
+
                         <p className="carousel-category">
                           {project.category}
                         </p>
+
                         <div className="carousel-tools">
-                          <span className="tools-label">Tools & Features</span>
+                          <span className="tools-label">
+                            Strategy & Tools
+                          </span>
                           <p>{project.tools}</p>
                         </div>
                       </div>
                     </div>
+
                     <div className="carousel-image-wrapper">
                       <WorkImage image={project.image} alt={project.title} />
                     </div>
@@ -123,13 +133,15 @@ const Work = () => {
             </div>
           </div>
 
-          {/* Dot Indicators */}
           <div className="carousel-dots">
             {projects.map((_, index) => (
               <button
                 key={index}
-                className={`carousel-dot ${index === currentIndex ? "carousel-dot-active" : ""
-                  }`}
+                className={`carousel-dot ${
+                  index === currentIndex
+                    ? "carousel-dot-active"
+                    : ""
+                }`}
                 onClick={() => goToSlide(index)}
                 aria-label={`Go to project ${index + 1}`}
                 data-cursor="disable"
