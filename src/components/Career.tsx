@@ -25,7 +25,7 @@ const Career = () => {
             </div>
             <p>
               Managing 15+ USA-based healthcare client accounts with
-              high-budget Google Ads campaigns averaging around $2000/day
+              high-budget Google Ads campaigns averaging around $2000/months
               per client. Focused on patient acquisition through Search Ads,
               Call Campaigns, and Lead Generation strategies. Specialized in
               high-intent keyword targeting, call ad optimization, negative
@@ -42,7 +42,7 @@ const Career = () => {
                 <h4>Performance Marketer</h4>
                 <h5>Securium Solutions Pvt. Ltd.</h5>
               </div>
-              <h3>Start Date – Oct 2025</h3>
+              <h3>Start Date Aug 2024 – Oct 2025</h3>
             </div>
             <p>
               Managed Google Ads and Meta Ads campaigns across multiple

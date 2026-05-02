@@ -1,6 +1,6 @@
 <<<<<<< HEAD
 # piyush-portfolio
-Hi i am full stack developer this is my portfolio 
+Hi i am Digital marketer this is my portfolio 
 =======
 # React + TypeScript + Vite
 
